@@ -1,0 +1,10 @@
+[paths]
+core_checkpoint = "checkpoints/SDT-Core.pt"
+rinalmo_checkpoint = "checkpoints/SDT-RiNALMo.pt"
+prediction_output_dir = "outputs/predictions"
+evaluation_output_dir = "outputs/evaluations"
+
+[prediction]
+model = "SDT-Core"
+device = "auto"
+
